@@ -1,6 +1,6 @@
-# NEXORA – An Offline Agent
+# NEXORA - An Offline Agent
 
-## Person 4 – Code Interaction and Visualization
+## Person 4 - Code Interaction and Visualization
 
 ### Project Overview
 NEXORA helps students understand programming concepts through interactive code demonstrations, visual diagrams, mind maps and learning modules.
@@ -55,4 +55,4 @@ streamlit run person4/person4_app.py
 ```
 
 ### Developed By
-Person 4 – Code Interaction and Visualization
+Person 4 - Code Interaction and Visualization
